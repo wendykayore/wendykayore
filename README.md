@@ -32,13 +32,15 @@
 
 <p>
   <strong>DESENVOLVIMENTO</strong><br/>
-  <img src="https://img.shields.io/badge/Python-070C1C?style=flat-square&logo=python&logoColor=3DFFA8" alt="Python"/>
+  <img src="https://img.shields.io/badge/TypeScript-070C1C?style=flat-square&logo=typescript&logoColor=3DFFA8" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/JavaScript-070C1C?style=flat-square&logo=javascript&logoColor=3DFFA8" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Python-070C1C?style=flat-square&logo=python&logoColor=3DFFA8" alt="Python"/>
   <img src="https://img.shields.io/badge/HTML5-070C1C?style=flat-square&logo=html5&logoColor=3DFFA8" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS-070C1C?style=flat-square&logo=css&logoColor=3DFFA8" alt="CSS"/>
   <img src="https://img.shields.io/badge/Git-070C1C?style=flat-square&logo=git&logoColor=3DFFA8" alt="Git"/>
   <img src="https://img.shields.io/badge/GitHub-070C1C?style=flat-square&logo=github&logoColor=3DFFA8" alt="GitHub"/>
   <img src="https://img.shields.io/badge/React_Native-070C1C?style=flat-square&logo=react&logoColor=3DFFA8" alt="React Native"/>
+  <img src="https://img.shields.io/badge/Expo-070C1C?style=flat-square&logo=expo&logoColor=3DFFA8" alt="Expo"/>
   <img src="https://img.shields.io/badge/GitHub_Pages-070C1C?style=flat-square&logo=githubpages&logoColor=3DFFA8" alt="GitHub Pages"/>
   <img src="https://img.shields.io/badge/Apps-070C1C?style=flat-square" alt="Apps"/>
 </p>
@@ -57,27 +59,19 @@
 </div>
 
 ```python
-# missao.py — sobre mim, em unidades SI (e um pouco de PMBOK)
+# missao.py — sobre mim
 from math import sqrt
 
-# gestão de projetos: valor agregado
-PV, EV, AC = 120, 126, 118       # planejado, agregado, custo real [mil R$]
-SPI = EV / PV                    # 1.05 → adiantado
-CPI = EV / AC                    # 1.07 → abaixo do orçamento
+μ = 3.986004418e14                # parâmetro gravitacional da Terra [m³/s²]
+r = (6371 + 408) * 1e3            # raio da órbita da ISS [m]
+v = sqrt(μ / r)                   # 7.67 km/s
 
-# engenharia mecânica: tensão normal numa barra
-F, A = 12e3, 80e-6               # força [N], área da seção [m²]
-σ = F / A                        # 150 MPa
-
-# espaço: a ISS passando por cima da aurora
-μ = 3.986004418e14               # parâmetro gravitacional da Terra [m³/s²]
-r = (6371 + 408) * 1e3           # raio da órbita [m]
-v = sqrt(μ / r)                  # 7.67 km/s
-
-eu = {
-    "papel":  ["gerente de projetos", "engenheira mecânica", "dev web & apps"],
-    "paixão": ["espaço", "estrelas", "aurora boreal"],
-    "agora":  "entregando projetos no prazo, de olho no céu",
+wendy = {
+    "faço":       ["apps em React Native", "sites", "dashboards de dados"],
+    "stack":      ["TypeScript", "JavaScript", "Python", "Expo"],
+    "conquistas": ["🥈 Hackathon Credsystem 2026", "🏆 NASA Space Apps"],
+    "paixão":     ["espaço", "estrelas", "aurora boreal"],
+    "agora":      "construindo apps e olhando pro céu",
 }
 ```
 
