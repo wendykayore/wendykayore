@@ -19,25 +19,14 @@
 </p>
 
 <p>
-  <strong>GESTÃO DE PROJETOS</strong><br/>
-  <img src="https://img.shields.io/badge/Gest%C3%A3o_de_Projetos-070C1C?style=flat-square" alt="Gestão de Projetos"/>
-  <img src="https://img.shields.io/badge/Planejamento-070C1C?style=flat-square" alt="Planejamento"/>
-  <img src="https://img.shields.io/badge/Cronogramas-070C1C?style=flat-square" alt="Cronogramas"/>
-  <img src="https://img.shields.io/badge/GitHub-070C1C?style=flat-square&logo=github&logoColor=A78BFA" alt="GitHub"/>
-</p>
-
-<p>
-  <strong>ENGENHARIA MECÂNICA</strong><br/>
-  <img src="https://img.shields.io/badge/Engenharia_Mec%C3%A2nica-070C1C?style=flat-square" alt="Engenharia Mecânica"/>
-  <img src="https://img.shields.io/badge/Projeto_Mec%C3%A2nico-070C1C?style=flat-square" alt="Projeto Mecânico"/>
-  <img src="https://img.shields.io/badge/Python-070C1C?style=flat-square&logo=python&logoColor=38E1FF" alt="Python"/>
-</p>
-
-<p>
-  <strong>WEB & APPS</strong><br/>
+  <strong>DESENVOLVIMENTO</strong><br/>
+  <img src="https://img.shields.io/badge/Python-070C1C?style=flat-square&logo=python&logoColor=3DFFA8" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-070C1C?style=flat-square&logo=javascript&logoColor=3DFFA8" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/HTML5-070C1C?style=flat-square&logo=html5&logoColor=3DFFA8" alt="HTML5"/>
   <img src="https://img.shields.io/badge/CSS-070C1C?style=flat-square&logo=css&logoColor=3DFFA8" alt="CSS"/>
-  <img src="https://img.shields.io/badge/JavaScript-070C1C?style=flat-square&logo=javascript&logoColor=3DFFA8" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Git-070C1C?style=flat-square&logo=git&logoColor=3DFFA8" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-070C1C?style=flat-square&logo=github&logoColor=3DFFA8" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/React_Native-070C1C?style=flat-square&logo=react&logoColor=3DFFA8" alt="React Native"/>
   <img src="https://img.shields.io/badge/GitHub_Pages-070C1C?style=flat-square&logo=githubpages&logoColor=3DFFA8" alt="GitHub Pages"/>
   <img src="https://img.shields.io/badge/Apps-070C1C?style=flat-square" alt="Apps"/>
 </p>
