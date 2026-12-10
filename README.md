@@ -4,9 +4,13 @@
 
 <p><i>Gerencio projetos com a cabeça nas estrelas e os pés no cronograma.</i></p>
 
+<p>🏆 <b>Premiada no NASA Space Apps Challenge</b></p>
+
 <p>🌍 <b>Missão em destaque:</b> <a href="https://wendykayore.github.io">Home Planet Pioneers</a> — dashboard e mapa sobre calor extremo<br/>com dados de satélite da NASA, feitos para o <i>Pale Blue Dot Challenge</i>.</p>
 
 <p>
+  <a href="https://www.linkedin.com/in/wendybarbosa/"><img src="https://img.shields.io/badge/LINKEDIN-070C1C?style=for-the-badge&labelColor=070C1C" alt="LINKEDIN"/></a>
+  &nbsp;
   <a href="https://wendykayore.github.io"><img src="https://img.shields.io/badge/HOME_PLANET_PIONEERS-070C1C?style=for-the-badge&logo=githubpages&logoColor=3DFFA8&labelColor=070C1C" alt="HOME PLANET PIONEERS"/></a>
   &nbsp;
   <a href="https://wendykayore.github.io/dashboard.html"><img src="https://img.shields.io/badge/DASHBOARD-070C1C?style=for-the-badge&logo=plotly&logoColor=38E1FF&labelColor=070C1C" alt="DASHBOARD"/></a>
