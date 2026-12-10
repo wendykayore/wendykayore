@@ -8,7 +8,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/perfil.yml"
-      - "aurora-theme.json"
+      - "profile-3d-contrib/aurora-theme.json"
 
 permissions:
   contents: write
@@ -28,7 +28,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-          SETTING_JSON: aurora-theme.json
+          SETTING_JSON: profile-3d-contrib/aurora-theme.json
 
       - name: Cometa no gráfico de contribuições
         uses: Platane/snk/svg-only@v3

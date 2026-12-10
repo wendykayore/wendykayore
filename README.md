@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="space-banner.svg" alt="Wendy Barbosa — gestão de projetos, engenharia mecânica, web e espaço" width="100%"/>
+<img src="assets/space-banner.svg" alt="Wendy Barbosa — gestão de projetos, engenharia mecânica, web e espaço" width="100%"/>
 
 <p><i>Gerencio projetos com a cabeça nas estrelas e os pés no cronograma.</i></p>
 
@@ -20,7 +20,7 @@
 
 <table>
 <tr>
-<td width="44%" align="center"><img src="hackathon-credsystem.jpg" width="280" alt="Tela principal do app Portal do Cliente, aberta num celular"/></td>
+<td width="44%" align="center"><img src="assets/hackathon-credsystem.jpg" width="280" alt="Tela principal do app Portal do Cliente, aberta num celular"/></td>
 <td align="center">
 <h3>🥈 2º lugar · Hackathon Credsystem 2026</h3>
 <p><b>Portal do Cliente</b>: app Android de serviços financeiros<br/>(login, conta e cartões), desenvolvido em dupla.</p>
