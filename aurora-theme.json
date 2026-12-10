@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-aurora.svg",
+  "backgroundColor": "#05080F",
+  "foregroundColor": "#E0F2FF",
+  "strongColor": "#3DFFA8",
+  "weakColor": "#6B85AD",
+  "radarColor": "#A78BFA",
+  "growingAnimation": true,
+  "contribColors": [
+    "#0E1626",
+    "#123B45",
+    "#147062",
+    "#1FB889",
+    "#3DFFA8"
+  ]
+}
