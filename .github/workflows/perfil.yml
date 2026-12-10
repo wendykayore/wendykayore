@@ -1,0 +1,51 @@
+name: Atualizar perfil (gráfico 3D + cometa)
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # todo dia às 06:17 (horário de Brasília)
+  workflow_dispatch:         # botão "Run workflow" na aba Actions
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/perfil.yml"
+      - "aurora-theme.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar-perfil
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Gráfico 3D de contribuições (tema aurora)
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: aurora-theme.json
+
+      - name: Cometa no gráfico de contribuições
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/cometa.svg?color_snake=#7C3AED&color_dots=#EBF0F5,#B8F5DD,#6EE7B7,#21C08B,#0E8A5F
+            dist/cometa-dark.svg?palette=github-dark&color_snake=#A78BFA&color_dots=#0E1626,#123B45,#147062,#1FB889,#3DFFA8
+
+      - name: Commit & push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A profile-3d-contrib dist
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          git commit -m "chore: atualiza gráfico 3D e cometa"
+          git push
