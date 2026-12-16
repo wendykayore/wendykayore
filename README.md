@@ -23,7 +23,7 @@
 <td width="44%" align="center"><img src="assets/hackathon-credsystem.jpg" width="280" alt="Tela principal do app Portal do Cliente, aberta num celular"/></td>
 <td align="center">
 <h3>🥈 2º lugar · Hackathon Credsystem 2026</h3>
-<p><b>Portal do Cliente</b>: app Android de serviços financeiros<br/>(login, conta e cartões), desenvolvido em dupla.</p>
+<p><b>Portal do Cliente</b>: app Android de serviços financeiros<br/>(login, conta e cartões), desenvolvido em dupla com<br/><a href="https://github.com/nicoleestevamgerard-web"><b>Nicole Gerard</b></a>.</p>
 <p><img src="https://img.shields.io/badge/React_Native-070C1C?style=flat-square&logo=react&logoColor=38E1FF" alt="React Native"/> <img src="https://img.shields.io/badge/Expo-070C1C?style=flat-square&logo=expo&logoColor=3DFFA8" alt="Expo"/> <img src="https://img.shields.io/badge/TypeScript-070C1C?style=flat-square&logo=typescript&logoColor=A78BFA" alt="TypeScript"/> <img src="https://img.shields.io/badge/Android-070C1C?style=flat-square&logo=android&logoColor=3DFFA8" alt="Android"/></p>
 <sub>🔒 Código em repositório privado, acesso sob solicitação.</sub>
 </td>
