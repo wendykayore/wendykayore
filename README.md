@@ -30,6 +30,10 @@
 </tr>
 </table>
 
+<h3>Conquistas em dupla</h3>
+<p><a href="https://github.com/nicoleestevamgerard-web/nicoleestevamgerard-web/pull/1"><img src="https://github.githubassets.com/images/modules/profile/achievements/pair-extraordinaire-default.png" width="90" alt="Pair Extraordinaire"/></a></p>
+<p><b>Pair Extraordinaire</b> · conquistada em dupla com <a href="https://github.com/nicoleestevamgerard-web"><b>Nicole Gerard</b></a><br/><sub>selo do GitHub para commits em coautoria · <a href="https://github.com/nicoleestevamgerard-web/nicoleestevamgerard-web/pull/1">ver o trabalho em dupla</a></sub></p>
+
 <p>
   <strong>DESENVOLVIMENTO</strong><br/>
   <img src="https://img.shields.io/badge/TypeScript-070C1C?style=flat-square&logo=typescript&logoColor=3DFFA8" alt="TypeScript"/>
